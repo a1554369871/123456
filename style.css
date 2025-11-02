@@ -1,0 +1,70 @@
+/* 基础容器样式 */
+.todo-container {
+    max-width: 600px;
+    width: 100px auto;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* 标题样式 */
+.todo-title {
+    text-align: center;
+    color: #333;
+}
+
+/* 输入区域 */
+.input-container {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.todo-input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.add-button {
+    padding: 8px 16px;
+    background: #919191;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 列表区域 */
+.todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+}
+
+.todo-text {
+    flex: 1;
+}
+
+/* 完成状态样式 */
+.completed-text {
+    text-decoration: line-through;
+    color: #666;
+}
+
+/* 删除按钮 */
+.delete-button {
+    padding: 4px 8px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
